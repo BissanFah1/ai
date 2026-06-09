@@ -27,7 +27,7 @@ const Admin = () => {
 
   const fetchRestaurants = async () => {
     try {
-      const response = await fetch('http://localhost:5000/api/questions');
+      const response = await fetch('https://ai-backend-2ibc.onrender.com/api/questions');
       const data = await response.json();
       setRestaurants(data);
     } catch (error) {
@@ -47,7 +47,7 @@ const Admin = () => {
       };
 
       if (editingId) {
-        await fetch(`http://localhost:5000/api/questions/${editingId}`, {
+        await fetch(`https://ai-backend-2ibc.onrender.com/api/questions/${editingId}`, {
           method: 'PUT',
           headers: {
             'Content-Type': 'application/json'
@@ -55,7 +55,7 @@ const Admin = () => {
           body: JSON.stringify(payload)
         });
       } else {
-        await fetch('http://localhost:5000/api/questions', {
+        await fetch('https://ai-backend-2ibc.onrender.com/api/questions', {
           method: 'POST',
           headers: {
             'Content-Type': 'application/json'
@@ -81,7 +81,7 @@ const Admin = () => {
 
   const handleDelete = async (id) => {
     try {
-      await fetch(`http://localhost:5000/api/questions/${id}`, {
+      await fetch(`https://ai-backend-2ibc.onrender.com/api/questions/${id}`, {
         method: 'DELETE'
       });
       fetchRestaurants();

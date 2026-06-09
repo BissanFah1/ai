@@ -16,7 +16,7 @@ export default function ProtectedRoute({ children }) {
       }
 
       try {
-        const response = await fetch('http://localhost:5000/api/admin/verify', {
+        const response = await fetch('https://ai-backend-2ibc.onrender.com/api/admin/verify', {
           method: 'GET',
           headers: {
             'Authorization': `Bearer ${token}`,
