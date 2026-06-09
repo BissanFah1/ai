@@ -157,7 +157,6 @@ const Admin = () => {
           >
             <option value="مطعم">مطعم</option>
             <option value="كافيه">كافيه</option>
-            <option value="فندق">فندق</option>
             <option value="أخرى">أخرى</option>
           </select>
         </div>
